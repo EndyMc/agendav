@@ -127,7 +127,7 @@ return [
 
     // Twig options (no cache and debug on in the development environment)
     'twig.options' => [
-        'cache' => $isDevelopment ? false : __DIR__ . '/../var/cache/twig',
+        'cache' => false,
         'debug' => $isDevelopment,
     ],
 
