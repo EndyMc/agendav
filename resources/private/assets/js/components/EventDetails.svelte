@@ -128,9 +128,9 @@
 
 			{#if event.actions}
 				<footer>
-					<button class="secondary outline" onclick={() => act(ondelete)}><Icon icon={faTrashCan} /> {t('labels.delete')}</button>
-					<button class="secondary outline" onclick={() => act(onduplicate)}><Icon icon={faCopy} /> {t('labels.duplicate')}</button>
 					<button onclick={() => act(onmodify)}><Icon icon={faPenToSquare} /> {t('labels.modify')}</button>
+					<button class="secondary outline" onclick={() => act(onduplicate)}><Icon icon={faCopy} /> {t('labels.duplicate')}</button>
+					<button class="secondary outline" onclick={() => act(ondelete)}><Icon icon={faTrashCan} /> {t('labels.delete')}</button>
 				</footer>
 			{/if}
 		</article>
