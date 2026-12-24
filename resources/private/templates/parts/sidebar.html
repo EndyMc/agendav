@@ -3,7 +3,9 @@
 
 {# User: name, preferences and log out #}
 <div id="usermenu" class="block">
+  {% if not autologin_enabled %}
   <p class="username">{{ displayname }}</p>
+  {% endif %}
   <ul>
     {% if not calendar_read_only %}
     <li>
