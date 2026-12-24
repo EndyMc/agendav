@@ -18,7 +18,7 @@ $isDevelopment = getenv('AGENDAV_ENVIRONMENT') === 'dev';
 
 return [
     // Site title
-    'site.title' => 'AgenDAV',
+    'site.title' => 'Calendar',
 
     // Site logo (stored in public/img)
     'site.logo' => 'agendav_logo.svg',
@@ -32,7 +32,7 @@ return [
     'site.favicon' => 'favicon.ico',
 
     // Site footer. Optional
-    'site.footer' => 'AgenDAV ' . \AgenDAV\Version::V,
+    'site.footer' => '',
 
     // Base path when AgenDAV is served from a subdirectory (e.g. '/agendav').
     // Empty string means it is served at the root of the domain. Used to set
@@ -73,7 +73,8 @@ return [
         'br'    => 'Brezhoneg',
         'ca'    => 'Català',
         'de_DE' => 'Deutsch (Deutschland)',
-        'en'    => 'English',
+        'en'    => 'English (US)',
+        'en_UK' => 'English (UK)',
         'es_ES' => 'Español (España)',
         'et'    => 'Eesti',
         'fi'    => 'Suomi',
@@ -200,11 +201,11 @@ return [
     // Each event of the file is saved with one request to the CalDAV server
     'calendar.import' => true,
 
-    // Largest .ics file for the import, in bytes (default: 2 MB)
-    'calendar.import.max_size' => 2 * 1024 * 1024,
+    // Largest .ics file for the import, in bytes (default: 10 MB)
+    'calendar.import.max_size' => 10 * 1024 * 1024,
 
     // Most events in one .ics file for the import
-    'calendar.import.max_events' => 1000,
+    'calendar.import.max_events' => 3000,
 
     // Calendar sharing permissions (deprecated - only relevant when calendar.sharing is enabled)
     // These defaults are only useful for DAViCal (http://wiki.davical.org/index.php/Permissions)
@@ -241,7 +242,7 @@ return [
     'defaults.date_format' => 'ymd',
 
     // Default first day of week. Options: 0 (Sunday), 1 (Monday)
-    'defaults.weekstart' => 0,
+    'defaults.weekstart' => 1,
 
     // Default for showing the week numbers. Options: true/false
     'defaults.show_week_nb' => false,
