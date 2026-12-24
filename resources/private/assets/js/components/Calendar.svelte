@@ -296,11 +296,8 @@
 			info.el.classList.add('event-short');
 		}
 
-		// Icons for repeating events and events with reminders
+		// Icons for events with reminders
 		const icons = [];
-		if (event.rrule !== undefined) {
-			icons.push(faRotateRight);
-		}
 		if (event.reminders?.length > 0) {
 			icons.push(faBell);
 		}
