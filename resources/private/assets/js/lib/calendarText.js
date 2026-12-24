@@ -9,7 +9,7 @@
  * AgenDAV language ("de_DE", "en") to a locale for Intl ("de-DE", "en")
  */
 export function toLocale(language) {
-  return (language || 'en').replace('_', '-');
+  return "en-SE";
 }
 
 /**
